@@ -1,5 +1,5 @@
 class SessionsController < ApplicationController
-  before_action :redirect_if_signed_in, only: %[new create]
+  before_action :redirect_if_signed_in, only: %i[new create]
   before_action :require_authentication, only: :destroy
 
   def new

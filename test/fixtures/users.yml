@@ -1,5 +1,12 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
-arsen:
-  email: arsen@loopmasters.com
+DEFAULTS: &DEFAULTS
   password_digest: <%= BCrypt::Password.create("password") %>
+
+arsen:
+  email: arsen@test.com
+  <<: *DEFAULTS
+
+jane:
+  email: jane@test.com
+  <<: *DEFAULTS
